@@ -54,16 +54,6 @@
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=870255728)](https://github.com/stats-organization/github-stats-extended)
 
----
-
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/870255728/870255728/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/870255728/870255728/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/870255728/870255728/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
 
 ---
 
