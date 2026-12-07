@@ -43,12 +43,6 @@
 - RESTful API、日志排查、接口调试与性能分析
 - 熟悉常见设计模式、分层架构和基础分布式系统思想
 
-### Exploring
-
-- AI Agent 与 LLM 应用开发
-- Whisper 语音识别与模型蒸馏
-- FastAPI、PyTorch 与 AI 工程化实践
-
 ---
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=870255728)](https://github.com/stats-organization/github-stats-extended)
